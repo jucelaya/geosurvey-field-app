@@ -1,0 +1,8 @@
+{
+  "name": "GeoSurvey Field App",
+  "description": "A mobile field application for registering georeferenced photos during road surveys. It uses a KML/KMZ file to guide the route, allows for offline data capture, and provides multiple export options.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
